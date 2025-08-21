@@ -1,0 +1,1 @@
+hello! This is my mid term project. I created it using html and css. Its my first time creating a website and I created this website in a very short time I Hope you like it and plz do not forget to leave comment / remarks so that i can improve my project.
